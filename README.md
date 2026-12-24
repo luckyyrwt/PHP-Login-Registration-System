@@ -29,7 +29,7 @@ I developed this project and deployed it on an **AWS EC2 Ubuntu instance** using
 
 ### Registration Page
 
-![Registration Page](screenshots/register.png)
+![Registration Page](screenshots/register.png.png)
 
 
 ## Project Deployment
