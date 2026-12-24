@@ -26,10 +26,17 @@ I developed this project and deployed it on an **AWS EC2 Ubuntu instance** using
 
 ## Application Screenshot
 
-
 ### Registration Page
-
 ![Registration Page](screenshots/register.png.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### MySQL Database Verification
+![Database](screenshots/database.png)
 
 
 ## Project Deployment
