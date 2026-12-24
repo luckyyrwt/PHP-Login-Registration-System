@@ -26,9 +26,11 @@ I developed this project and deployed it on an **AWS EC2 Ubuntu instance** using
 
 ## Application Screenshot
 
+
 ### Registration Page
 
 ![Registration Page](screenshots/register.png)
+
 
 ## Project Deployment
 
